@@ -1,0 +1,14 @@
+# Pixeltable project configuration (https://docs.pixeltable.com).
+# Entry 1 is your local database. Entry 2 is a Pixeltable Cloud database:
+# replace 'pxt://<your-org>:<your-db>' with your own org and database before `pxt db update`.
+
+[pixeltable]
+time_zone = 'UTC'
+
+[[pixeltable.database]]
+exclude = ['logs/**', '__pycache__/**', 'publish/**', 'probe_*', 'data/**']
+
+[[pixeltable.database]]
+name = 'pxt://<your-org>:<your-db>'
+include = ['app.py', 'udfs.py', 'requirements.txt']
+exclude = ['.venv/**', '__pycache__/**', '*.pyc', '.git/**', 'logs/**', '.env*', 'publish/**', 'probe_*', 'data/**']

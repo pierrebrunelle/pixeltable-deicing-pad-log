@@ -1,0 +1,2 @@
+pixeltable>=0.7.27
+opentelemetry-sdk
